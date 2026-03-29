@@ -21,7 +21,11 @@ void DonThuc::Get_DT()
        else if (iMu==1) cout<<"-X"<<endl;
        else cout<<"-X^"<<iMu<<endl;
     }
-    else
+    else if (iMu==0)
+    {
+        cout<<iSo<<endl;
+    }
+    else 
     {
         cout<<iSo<<"X^"<<iMu<<endl;
     }
